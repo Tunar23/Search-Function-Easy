@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+
+.container {
+  width: 80%;
+  max-width: 1140px;
+  margin-inline: auto;
+}
+
+.head img {
+  width: 200px;
+  height: auto;
+  object-fit: cover;
+}
+
+.search input {
+  padding: 5px 35px;
+  text-align: left;
+  outline: none;
+  border-radius: 5px;
+  background-color: rgb(175, 193, 226);
+  transition: all 0.3s ease-in-out;
+  font-size: 16px;
+  font-weight: 500;
+
+  &:focus {
+    background-color: rgb(182, 243, 205);
+  }
+}
